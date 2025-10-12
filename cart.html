@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - Coffee Bliss</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fffaf5;
+      color: #5c3d2e;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 3rem;
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .logo img {
+      height: 50px;
+      border-radius: 10px;
+    }
+
+    a {
+      text-decoration: none;
+      color: #5c3d2e;
+      font-weight: bold;
+    }
+
+    .cart-container {
+      max-width: 800px;
+      margin: 6rem auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #d2691e;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+
+    th, td {
+      padding: 12px;
+      border-bottom: 1px solid #eee;
+      text-align: center;
+    }
+
+    th {
+      background-color: #f8e8d0;
+    }
+
+    .btn {
+      background: #d2691e;
+      color: white;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #a0522d;
+    }
+
+    .total {
+      text-align: right;
+      font-weight: bold;
+      margin-top: 1rem;
+      font-size: 1.2rem;
+    }
+
+    .actions {
+      text-align: right;
+      margin-top: 1rem;
+    }
+
+    .empty {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 1.2rem;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><img src="https://th.bing.com/th/id/OIP.Omxz6YxkdWGuv3uqoImxogHaE8?w=281&h=188&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Coffee Logo"></a>
+    </div>
+    <a href="index.html"><i class="fas fa-home"></i> Back to Home</a>
+  </header>
+
+  <div class="cart-container">
+    <h1>Your Cart</h1>
+    <div id="cart-items"></div>
+  </div>
+
+  <script>
+    // Retrieve cart from localStorage
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    const cartItemsDiv = document.getElementById("cart-items");
+
+    function displayCart() {
+      if (cart.length === 0) {
+        cartItemsDiv.innerHTML = '<p class="empty">Your cart is empty ☕</p>';
+        return;
+      }
+
+      let tableHTML = `
+        <table>
+          <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Price (₹)</th>
+            <th>Action</th>
+          </tr>
+      `;
+
+      let total = 0;
+      cart.forEach((item, index) => {
+        total += item.price * item.qty;
+        tableHTML += `
+          <tr>
+            <td>${item.name}</td>
+            <td>${item.qty}</td>
+            <td>${item.price * item.qty}</td>
+            <td><button class="btn" onclick="removeItem(${index})">Remove</button></td>
+          </tr>
+        `;
+      });
+
+      tableHTML += `</table>
+        <p class="total">Total: ₹${total}</p>
+        <div class="actions">
+          <button class="btn" onclick="clearCart()">Clear Cart</button>
+          <button class="btn">Proceed to Checkout</button>
+        </div>
+      `;
+
+      cartItemsDiv.innerHTML = tableHTML;
+    }
+
+    function removeItem(index) {
+      cart.splice(index, 1);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      displayCart();
+    }
+
+    function clearCart() {
+      localStorage.removeItem("cart");
+      cart = [];
+      displayCart();
+    }
+
+    displayCart();
+  </script>
+</body>
+</html>

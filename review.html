@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coffee Bliss - Customer Reviews</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fffaf5;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* HEADER */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 3rem;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .logo img {
+      height: 50px;
+      border-radius: 10px;
+    }
+
+    .navbar a {
+      margin: 0 1rem;
+      color: #5c3d2e;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .navbar a:hover,
+    .navbar a.active {
+      color: #d2691e;
+    }
+
+    /* PAGE TITLE */
+    .page-title {
+      text-align: center;
+      margin: 80px 0 30px;
+      color: #5c3d2e;
+      font-size: 2.5rem;
+      font-weight: 700;
+      position: relative;
+    }
+
+    .page-title::after {
+      content: "";
+      position: absolute;
+      width: 80px;
+      height: 3px;
+      background: #d2691e;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 2px;
+    }
+
+    /* REVIEW GRID */
+    .review-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px 50px;
+    }
+
+    .review-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .review-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .review-card img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #d2691e;
+      margin-bottom: 15px;
+    }
+
+    .review-card h3 {
+      margin: 10px 0 5px;
+      font-size: 1.3rem;
+      color: #5c3d2e;
+    }
+
+    .review-card .stars {
+      color: #ffa500;
+      margin-bottom: 10px;
+    }
+
+    .review-card p {
+      font-size: 0.95rem;
+      color: #7b6a5b;
+      line-height: 1.5;
+      margin-bottom: 15px;
+    }
+
+    .review-date {
+      font-size: 0.8rem;
+      color: #a9a9a9;
+    }
+
+    /* ADD REVIEW SECTION */
+    .add-review {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .add-btn {
+      background: #d2691e;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: bold;
+      display: inline-block;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .add-btn:hover {
+      background: #a0522d;
+      transform: scale(1.05);
+    }
+
+    @media(max-width: 768px) {
+      .navbar {
+        display: none;
+      }
+      .icons #menu-btn {
+        display: inline-block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <img src="https://th.bing.com/th/id/OIP.Omxz6YxkdWGuv3uqoImxogHaE8?w=281&h=188&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Coffee Logo">
+    </div>
+
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="products.html">Products</a>
+      <a href="review.html" class="active">Review</a>
+      <a href="#contact">Contact</a>
+      <a href="#blogs">Blogs</a>
+    </nav>
+  </header>
+
+  <!-- PAGE TITLE -->
+  <h1 class="page-title">Customer Reviews</h1>
+
+  <!-- REVIEW GRID -->
+  <div class="review-container">
+    <div class="review-card">
+      <img src=>
+      <h3>Sathvika</h3>
+      <div class="stars">
+        ★★★★★
+      </div>
+      <p>Absolutely love the caramel latte here! The atmosphere is cozy and relaxing, perfect for working or meeting friends.</p>
+      <div class="review-date">Reviewed on Sept 15, 2025</div>
+    </div>
+
+    <div class="review-card">
+      <img src=>
+      <h3>Kavya</h3>
+      <div class="stars">
+        ★★★★☆
+      </div>
+      <p>Their espresso is strong and bold, just how I like it. Would love to see more vegan dessert options though.</p>
+      <div class="review-date">Reviewed on Sept 12, 2025</div>
+    </div>
+
+    <div class="review-card">
+      <img src=>
+      <h3>Renuka</h3>
+      <div class="stars">
+        ★★★★★
+      </div>
+      <p>The staff is super friendly and always greet you with a smile. Their cold brew is my go-to every summer.</p>
+      <div class="review-date">Reviewed on Sept 10, 2025</div>
+    </div>
+
+    <div class="review-card">
+      <img src=>
+      <h3>Daniel</h3>
+      <div class="stars">
+        ★★★★☆
+      </div>
+      <p>Great coffee and quick service! The mocha had the perfect blend of coffee and chocolate flavor.</p>
+      <div class="review-date">Reviewed on Sept 8, 2025</div>
+    </div>
+  </div>
+
+  <!-- ADD REVIEW -->
+  <div class="add-review">
+    <a href="#" class="add-btn"><i class="fas fa-pencil-alt"></i> Write a Review</a>
+  </div>
+
+</body>
+</html>

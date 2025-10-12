@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Bliss - Menu</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Menu Page Styles */
+    .menu-section {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: #fff8f3;
+    }
+
+    .menu-section h1 {
+      font-size: 2.5rem;
+      color: #5c3d2e;
+      margin-bottom: 1rem;
+    }
+
+    .menu-section p {
+      font-size: 1rem;
+      color: #7a5c4d;
+      margin-bottom: 2rem;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 0 2rem;
+    }
+
+    .menu-card {
+      background: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .menu-card .content {
+      padding: 1rem;
+    }
+
+    .menu-card h3 {
+      font-size: 1.3rem;
+      color: #5c3d2e;
+      margin-bottom: 0.5rem;
+    }
+
+    .menu-card p {
+      font-size: 0.95rem;
+      color: #7a5c4d;
+      margin-bottom: 0.5rem;
+    }
+
+    .menu-card .price {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #4b2e2e;
+    }
+
+    .btn-order {
+      display: inline-block;
+      background: #5c3d2e;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 0.5rem;
+      transition: background 0.3s ease;
+    }
+
+    .btn-order:hover {
+      background: #7a5c4d;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">
+      <img src="https://th.bing.com/th/id/OIP.Omxz6YxkdWGuv3uqoImxogHaE8?w=281&h=188&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Coffee Logo">
+    </div>
+
+    <nav class="navbar">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="#products">Products</a>
+      <a href="#review">Review</a>
+      <a href="#contact">Contact</a>
+      <a href="#blogs">Blogs</a>
+    </nav>
+
+    <div class="nav-actions">
+      <form class="search-form">
+        <input type="text" placeholder="Search here..." />
+        <button type="submit"><i class="fas fa-search"></i></button>
+      </form>
+      <div class="icons">
+        <i class="fas fa-shopping-cart"></i>
+        <i class="fas fa-bars" id="menu-btn"></i>
+      </div>
+    </div>
+  </header>
+
+  <section class="menu-section">
+    <h1>Our Coffee Menu</h1>
+    <p>Freshly brewed happiness, just for you ☕</p>
+
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="Espresso">
+        <div class="content">
+          <h3>Espresso</h3>
+          <p>Strong, bold and energizing shot of coffee.</p>
+          <span class="price">$3.50</span><br>
+          <a href="#" class="btn-order">Order Now</a>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Cappuccino">
+        <div class="content">
+          <h3>Cappuccino</h3>
+          <p>Creamy foam with a shot of espresso.</p>
+          <span class="price">$4.00</span><br>
+          <a href="#" class="btn-order">Order Now</a>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="https://media.istockphoto.com/id/2168005130/photo/heart-shaped-latte-art-in-a-white-cup-with-coffee-beans-isolated-on-wooden-table-side-view-of.jpg?s=612x612&w=0&k=20&c=hQmWzRmUpVsrEVD97Dwy7jxk6FmRJhKbA2VNh_D5V9s=">
+        <div class="content">
+          <h3>Latte</h3>
+          <p>Smooth blend of milk and coffee perfection.</p>
+          <span class="price">$4.50</span><br>
+          <a href="#" class="btn-order">Order Now</a>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="https://t3.ftcdn.net/jpg/03/16/01/48/360_F_316014817_EC1KN7mAD86ALYhhwGUUeSsQoJIVMtfQ.jpg">
+        <div class="content">
+          <h3>Cold Brew</h3>
+          <p>Chilled coffee steeped for hours for rich flavor.</p>
+          <span class="price">$5.00</span><br>
+          <a href="#" class="btn-order">Order Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home - Coffee Bliss</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fffaf5;
+    }
+
+    nav {
+      background-color: #2e2e2e;
+      padding: 15px 20px;
+    }
+
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    nav ul li {
+      margin-right: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      padding: 40px 20px;
+      text-align: center;
+      background-color: #f4f1ec;
+    }
+
+    header h1 {
+      color: #5a3e1b;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      color: #444;
+    }
+
+    section {
+      padding: 30px 20px;
+    }
+
+    section h2 {
+      color: #5a3e1b;
+      margin-bottom: 20px;
+    }
+
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .product {
+      flex: 1 1 30%;
+      background-color: #fefefe;
+      border: 1px solid #ddd;
+      padding: 15px;
+      text-align: center;
+      border-radius: 5px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.05);
+    }
+
+    .product img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+
+    .product h3 {
+      margin: 10px 0 5px;
+      color: #333;
+    }
+
+    .product p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #2e2e2e;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#">Menu</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>Welcome to Coffee Bliss</h1>
+    <p>Your daily dose of comfort and caffeine.</p>
+  </header>
+
+  <!-- Intro Section -->
+  <section>
+    <h2>About Our Café</h2>
+    <p>
+      At Coffee Bliss, we are more than just a coffee shop — we are a community.
+      Our beans are ethically sourced, our pastries are baked fresh every morning, and our drinks are crafted with care.
+    </p>
+    <p>
+      Whether you're grabbing a cup on the go or staying to relax, we invite you to experience coffee in a whole new way.
+    </p>
+    <a href="index.html" class="button">Enter Coffee Bliss</a>
+  </section>
+
+  <!-- Product Gallery -->
+  <section>
+    <h2>Our Favorites</h2>
+    <div class="products">
+      <div class="product">
+        <img src="images/coffee1.jpg" alt="Espresso">
+        <h3>Classic Espresso</h3>
+        <p>Bold and rich with a smooth crema. Perfect for a quick pick-me-up.</p>
+      </div>
+      <div class="product">
+        <img src="images/latte1.jpg" alt="Latte">
+        <h3>Vanilla Latte</h3>
+        <p>Our signature blend mixed with velvety milk and a hint of vanilla.</p>
+      </div>
+      <div class="product">
+        <img src="images/pastry1.jpg" alt="Croissant">
+        <h3>Fresh Croissant</h3>
+        <p>Flaky, buttery, and baked fresh every morning. Best paired with coffee.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Coffee Bliss | All Rights Reserved
+  </footer>
+
+</body>
+</html>

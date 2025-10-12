@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coffee Bliss - Blogs</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fffaf5;
+      color: #333;
+    }
+
+    a { text-decoration: none; }
+
+    /* === HEADER === */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 3rem;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .logo img {
+      height: 50px;
+      border-radius: 10px;
+    }
+
+    .navbar a {
+      margin: 0 1rem;
+      color: #5c3d2e;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .navbar a:hover,
+    .navbar a.active {
+      color: #d2691e;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .search-form input {
+      padding: 0.5rem;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .search-form button {
+      background: #d2691e;
+      border: none;
+      padding: 0.5rem 0.7rem;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .search-form button:hover {
+      background: #a0522d;
+    }
+
+    .icons i {
+      font-size: 1.3rem;
+      margin: 0 0.5rem;
+      color: #5c3d2e;
+      cursor: pointer;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    .icons i:hover {
+      color: #d2691e;
+      transform: scale(1.1);
+    }
+
+    /* === BLOG SECTION === */
+    .blogs {
+      padding: 7rem 3rem 3rem;
+      text-align: center;
+    }
+
+    .blogs h1 {
+      font-size: 2.5rem;
+      color: #5c3d2e;
+      margin-bottom: 1rem;
+    }
+
+    .blogs p {
+      font-size: 1.1rem;
+      color: #7a5b47;
+      margin-bottom: 3rem;
+    }
+
+    .blog-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .blog-card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .blog-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .blog-content {
+      padding: 1.5rem;
+      text-align: left;
+    }
+
+    .blog-content h3 {
+      color: #5c3d2e;
+      margin-bottom: 0.5rem;
+    }
+
+    .blog-content p {
+      color: #666;
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .blog-content .read-more {
+      background: #d2691e;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-weight: 500;
+      transition: background 0.3s ease;
+    }
+
+    .blog-content .read-more:hover {
+      background: #a0522d;
+    }
+
+    /* === FOOTER === */
+    footer {
+      background: #5c3d2e;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 768px) {
+      .navbar { display: none; }
+      .icons #menu-btn { display: inline-block; }
+      .blogs { padding: 6rem 1rem 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="https://th.bing.com/th/id/OIP.Omxz6YxkdWGuv3uqoImxogHaE8?w=281&h=188&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Coffee Logo">
+    </div>
+
+    <nav class="navbar">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="review.html">Review</a>
+      <a href="login.html">Login</a>
+      <a href="contact.html">Contact</a>
+      <a href="blog.html" class="active">Blogs</a>
+    </nav>
+
+    <div class="nav-actions">
+      <form class="search-form">
+        <input type="text" placeholder="Search here..." />
+        <button type="submit"><i class="fas fa-search"></i></button>
+      </form>
+
+      <div class="icons">
+        <i class="fas fa-shopping-cart"></i>
+        <i class="fas fa-bars" id="menu-btn"></i>
+      </div>
+    </div>
+  </header>
+
+  <section class="blogs" id="blogs">
+    <h1>Our Coffee Stories ☕</h1>
+    <p>Discover insights, brewing tips, and coffee adventures from our baristas and community.</p>
+
+    <div class="blog-container">
+      <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9" alt="Coffee beans">
+        <div class="blog-content">
+          <h3>The Art of Brewing the Perfect Cup</h3>
+          <p>Explore the secrets behind crafting a perfectly balanced cup of coffee with rich aroma and flavor.</p>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+      </div>
+
+      <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187" alt="Latte art">
+        <div class="blog-content">
+          <h3>Mastering Latte Art</h3>
+          <p>Turn your morning coffee into a work of art. Learn techniques to create hearts, leaves, and more.</p>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+      </div>
+
+      <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Cafe interior">
+        <div class="blog-content">
+          <h3>Inside Our Coffee Bliss Café</h3>
+          <p>Get a behind-the-scenes look at the cozy atmosphere and friendly faces that make our café special.</p>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Coffee Bliss. All Rights Reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
